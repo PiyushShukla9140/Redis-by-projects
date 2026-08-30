@@ -46,7 +46,7 @@ app.get("/otp/:phone/ttl",async(req,res)=>{
     const ttl = await redis.ttl(otpKey(req.params.phone));
     // redis ttl method returns the metadata associated with that key not the value of that key
     // metadata can be of many types
-    // attempts, maxAttempts, createdAt, lastAttemptAt, blockedUntil 
+    // attempts, maxAttempts, createdAt, lastAttemptAt, blockedUntil etc (you can check it on ioredis website)
     res.json({ttl});
 })
 
