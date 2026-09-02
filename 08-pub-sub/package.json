@@ -1,0 +1,15 @@
+{
+    "name": "04-login-otp",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "api":"node src/api.js",
+        "subscriber":"node src/subscriber.js"
+    },
+    "dependencies": {
+        "bullmq": "^6.3.2",
+        "express": "^5.2.1",
+        "ioredis": "^6.0.0"
+    }
+}
